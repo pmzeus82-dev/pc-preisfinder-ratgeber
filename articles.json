@@ -1,8 +1,63 @@
 {
   "version": 1,
   "title": "PC-Preisfinder Ratgeber",
-  "updated": "2026-11-25",
+  "updated": "2026-12-01",
   "articles": [
+    {
+      "id": "heimnetz-router-mesh-lan-planen",
+      "date": "2026-12-01",
+      "title": "Heimnetz planen: Router, Mesh-WLAN oder LAN-Kabel?",
+      "teaser": "Welcher Router passt zum Anschluss, wann lohnt sich Mesh und wo ist ein Kabel die bessere Wahl? Ein Überblick für ein stabiles Heimnetz.",
+      "summary": "Zuerst die Anschlussart (DSL, Kabel, Glasfaser) klären, denn das eingebaute Modem muss passen. Mesh-WLAN lohnt sich bei mehreren Etagen oder Funklöchern, am besten mit kabelgebundenem Backhaul. Stationäre Geräte wie Gaming-PC oder NAS sind per LAN-Kabel am zuverlässigsten angebunden.",
+      "image": "https://raw.githubusercontent.com/pmzeus82-dev/pc-preisfinder-ratgeber/main/img/heimnetz-router-mesh-lan-planen.webp",
+      "body": "## Erst der Anschluss, dann das WLAN\nBevor es um Funkstandards geht, steht eine einfache Frage: Wie kommt das Internet ins Haus? DSL, Kabel (DOCSIS) und Glasfaser brauchen jeweils ein passendes Modem. Viele Router haben das Modem eingebaut – aber eben nur für *eine* Anschlussart. Ein DSL-Router funktioniert nicht am Kabelanschluss und umgekehrt. Bei Glasfaser hängt es davon ab, ob ein separates Glasfaser-Modem (ONT) vorhanden ist; dann reicht ein Router mit WAN-Buchse.\n\nIn Deutschland gilt seit 2016 die **Routerfreiheit**: Sie dürfen statt des Provider-Geräts einen eigenen Router verwenden. Der Anbieter muss Ihnen die nötigen Zugangsdaten herausgeben. Prüfen Sie vor dem Kauf, welche Anschlussart Sie haben und ob Telefonie (DECT, analoge Anschlüsse) über den Router laufen soll.\n\n## WLAN-Standards kurz erklärt\n- **Wi-Fi 6 (802.11ax):** heute solider Standard, effizient bei vielen gleichzeitig verbundenen Geräten.\n- **Wi-Fi 6E:** wie Wi-Fi 6, nutzt aber zusätzlich das 6-GHz-Band – weniger belegt, dafür geringere Reichweite durch Wände.\n- **Wi-Fi 7 (802.11be):** bringt unter anderem breitere Kanäle im 6-GHz-Band und *Multi-Link Operation* (gleichzeitige Nutzung mehrerer Bänder). Den Vorteil haben Sie nur, wenn auch Ihre Endgeräte Wi-Fi 7 beherrschen.\n\nFaustregel: Der Router muss nicht moderner sein als die Geräte, die ihn nutzen – aber er sollte die nächsten Jahre mithalten. Ein Blick auf Smartphone, Notebook und PC-WLAN-Karte zeigt, was sinnvoll ist.\n\n## Frequenzbänder und Reichweite\nDas **2,4-GHz-Band** reicht weiter und kommt besser durch Wände, ist aber langsamer und oft durch Nachbarnetze und andere Funkgeräte überlastet. **5 GHz** und **6 GHz** sind deutlich schneller, verlieren aber durch Decken, Stahlbeton und Fußbodenheizung schneller an Signal. Ein einzelner Router im Flur reicht in einer kleinen Wohnung meist aus; in mehrstöckigen Häusern oder bei dicken Wänden oft nicht.\n\n## Wann sich Mesh-WLAN lohnt\nEin **Mesh-System** besteht aus mehreren Zugangspunkten, die ein gemeinsames Netz mit einem Namen bilden. Geräte wechseln automatisch zum besten Knoten – ohne manuelles Umschalten wie bei einfachen Repeatern. Das lohnt sich bei:\n- mehreren Etagen oder verwinkelten Grundrissen,\n- Funklöchern im Garten, Keller oder Arbeitszimmer,\n- vielen Geräten im ganzen Haus.\n\nWichtig ist die Verbindung der Knoten untereinander (*Backhaul*). Funk-Backhaul kostet Bandbreite, besonders über mehrere Stationen. Am besten ist ein **kabelgebundener Backhaul** per LAN-Kabel – dann arbeitet jeder Knoten mit voller Leistung. Achten Sie beim Kauf darauf, dass Router und Mesh-Knoten zueinander kompatibel sind; Systeme verschiedener Hersteller lassen sich oft nicht mischen, auch wenn der Standard *EasyMesh* hier Abhilfe verspricht.\n\n## Kabel schlägt Funk – wo es geht\nFür den Gaming-PC, die Konsole, den Fernseher oder das NAS ist ein **LAN-Kabel** die zuverlässigste Lösung: stabile Latenz, keine Funkstörungen, volle Geschwindigkeit. Liegt kein Kabel, kann **Powerline** (Netzwerk über die Stromleitung) eine Alternative sein; die tatsächliche Geschwindigkeit hängt aber stark von der Hausinstallation ab und lässt sich vorab kaum vorhersagen.\n\nReichen die LAN-Buchsen am Router nicht, hilft ein **Switch**. Für Zuhause genügt meist ein einfacher, nicht verwalteter (*unmanaged*) Switch. Wer ein schnelles NAS oder einen Internetanschluss über 1 Gbit/s hat, sollte auf **2,5-Gbit/s-Ports** an Router, Switch und PC achten – sonst bremst das schwächste Glied.\n\n## WLAN im PC selbst\nViele Desktop-Mainboards haben WLAN bereits an Bord. Fehlt es, gibt es **USB-WLAN-Adapter** (einfach, aber oft schwächer) und **PCIe-WLAN-Karten** mit externen Antennen (meist bessere Empfangsleistung). Der Adapter sollte denselben Standard wie Ihr Router unterstützen, sonst bleibt Leistung ungenutzt.\n\n## Checkliste vor dem Kauf\n1. Anschlussart klären (DSL, Kabel, Glasfaser) und ob Telefonie über den Router laufen soll.\n2. Wohnfläche, Etagen und Wandmaterial einschätzen: ein Router oder Mesh?\n3. Prüfen, welche WLAN-Standards Ihre Geräte beherrschen.\n4. Kabelwege nutzen: stationäre Geräte möglichst per LAN anbinden.\n5. Bei schnellem Internet oder NAS auf 2,5-Gbit/s-Ports achten.\n6. Auf regelmäßige Firmware-Updates des Herstellers achten – das ist beim Router eine Sicherheitsfrage.",
+      "tags": [
+        "Netzwerk",
+        "WLAN",
+        "Grundlagen"
+      ],
+      "author": "Redaktion",
+      "links": [
+        {
+          "label": "Kaufberater Netzwerk",
+          "category": "NETZWERK",
+          "advisor": true
+        },
+        {
+          "label": "Mesh-WLAN-Systeme mit Wi-Fi 6 oder neuer",
+          "category": "NETZWERK",
+          "sub": "Mesh-WLAN",
+          "filters": {
+            "net_feat": [
+              "Mesh"
+            ],
+            "net_wifi": [
+              "Wi-Fi 7",
+              "Wi-Fi 6E",
+              "Wi-Fi 6"
+            ]
+          }
+        },
+        {
+          "label": "Switches mit 2,5 Gbit/s",
+          "category": "NETZWERK",
+          "sub": "Switches",
+          "filters": {
+            "net_port": [
+              "2,5 Gbit/s"
+            ]
+          }
+        },
+        {
+          "label": "WLAN-Adapter für den PC",
+          "category": "NETZWERK",
+          "sub": "WLAN-Adapter"
+        }
+      ],
+      "imageCredit": "Solijon Solayev / Wikimedia Commons",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wi-fi_router.jpg"
+    },
     {
       "id": "gaming-headset-richtig-waehlen",
       "date": "2026-11-25",
