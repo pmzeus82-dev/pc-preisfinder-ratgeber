@@ -1,8 +1,70 @@
 {
   "version": 1,
   "title": "PC-Preisfinder Ratgeber",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "articles": [
+    {
+      "id": "cpu-kuehler-luft-oder-aio",
+      "date": "2026-12-02",
+      "title": "CPU-Kühler: Luftkühler oder AiO-Wasserkühlung?",
+      "teaser": "Tower-Kühler oder All-in-One-Wasserkühlung? Vor- und Nachteile beider Bauarten und die wichtigsten Kompatibilitäts-Checks vor dem Kauf.",
+      "summary": "Luftkühler sind einfach, praktisch wartungsfrei und für die meisten PCs ausreichend. AiO-Wasserkühlungen schaffen Platz am Sockel und geben die Wärme direkt am Radiator ab, haben aber mit der Pumpe ein zusätzliches Verschleißteil. Vor dem Kauf Sockel, maximale Kühlerhöhe, RAM-Freiheit und Radiatorplätze im Gehäuse prüfen.",
+      "image": "https://raw.githubusercontent.com/pmzeus82-dev/pc-preisfinder-ratgeber/main/img/cpu-kuehler-luft-oder-aio.webp",
+      "imageCredit": "Nayu Kim from Toronto, Canada / Wikimedia Commons",
+      "imageLicense": "CC BY 2.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tuniq_Tower_120_CPU_cooler.jpg",
+      "body": "## Wozu ein guter CPU-Kühler?\nDer Prozessor setzt fast seine gesamte aufgenommene Leistung in Wärme um. Der Kühler muss diese Wärme vom Heatspreader der CPU aufnehmen und an die Luft im Gehäuse abgeben. Gelingt das nicht, taktet die CPU herunter, um sich zu schützen – das System wird langsamer, und die Lüfter drehen hörbar hoch. Ein passender Kühler sorgt also für gleichbleibende Leistung und vor allem für **Ruhe**.\n\nViele Prozessoren werden heute ohne Kühler verkauft, oft erkennbar an Zusätzen wie „tray“ oder dem Hinweis „ohne Kühler“ in der Produktbeschreibung. Prüfen Sie das vor dem Kauf, damit am Ende nicht das wichtigste Teil fehlt.\n\n## Luftkühler: einfach und langlebig\nEin Luftkühler besteht aus einer Bodenplatte, Heatpipes und einem Lamellenkörper, durch den ein oder zwei Lüfter Luft blasen.\n\n- **Vorteile:** wenige bewegliche Teile (nur die Lüfter), praktisch wartungsfrei, kein Risiko eines Lecks, Lüfter lassen sich leicht tauschen.\n- **Nachteile:** große Tower-Kühler sind schwer und hoch, können Arbeitsspeicher mit hohen Kühlkörpern verdecken und den Blick auf das Mainboard versperren.\n\nFür die meisten Alltags- und Gaming-PCs ist ein ordentlicher Tower-Kühler völlig ausreichend. Bei sehr flachen Gehäusen gibt es **Top-Blow-Kühler** und Low-Profile-Modelle, die nach unten auf das Mainboard blasen und dabei auch Spannungswandler mitkühlen.\n\n## AiO-Wasserkühlung: kompakt am Sockel, Platz am Radiator\nEine AiO („All-in-One“) ist ein geschlossener, vorbefüllter Kreislauf aus Pumpe mit Kühlblock auf der CPU, zwei Schläuchen und einem Radiator mit Lüftern. Gängige Radiatorgrößen sind **240, 280 und 360 mm**.\n\n- **Vorteile:** Rund um den Sockel bleibt viel Platz, die Wärme wird direkt an der Gehäusewand abgegeben, und größere Radiatoren können Lastspitzen gut abfangen.\n- **Nachteile:** Die Pumpe ist ein zusätzliches Verschleißteil und kann je nach Modell leise zu hören sein. Kühlflüssigkeit kann über die Jahre durch die Schläuche diffundieren; ein Nachfüllen ist bei den meisten AiOs nicht vorgesehen. Ein Leck ist selten, aber nicht ausgeschlossen.\n\nAchten Sie deshalb auf die **Garantiedauer laut Hersteller** – sie gibt einen Hinweis darauf, wie lange der Hersteller selbst mit einem störungsfreien Betrieb rechnet.\n\n## Welche Bauart passt zu mir?\n1. **Abwärme der CPU:** Die Hersteller geben für Prozessoren eine typische Leistungsaufnahme (TDP bzw. Basis- und Turbo-Leistung) an, für Kühler oft eine empfohlene Kühlleistung. Planen Sie beim Kühler lieber Reserve ein, denn moderne CPUs nutzen vorhandenen Kühlspielraum für höhere Turbo-Takte.\n2. **Lautstärke:** Größere Kühlflächen und größere Lüfter können dieselbe Wärme mit niedrigerer Drehzahl abführen. Das gilt für Tower-Kühler wie für Radiatoren.\n3. **Optik und Platz:** Wer ein aufgeräumtes Innenleben oder freie Sicht auf RAM und Mainboard möchte, greift eher zur AiO.\n4. **Wartung:** Wer den PC viele Jahre ohne Basteln nutzen möchte, ist mit einem Luftkühler meist auf der sicheren Seite.\n\n## Kompatibilität: die häufigsten Stolperfallen\n- **Sockel:** Der Kühler muss eine Halterung für Ihren CPU-Sockel mitbringen, etwa AMD AM4/AM5 oder Intel LGA1700/LGA1851. Liegt sie nicht bei, bieten manche Hersteller Montagekits separat an.\n- **Bauhöhe:** Jedes Gehäuse nennt eine maximale Kühlerhöhe. Vergleichen Sie sie mit der Höhe des Kühlers – inklusive Lüfter.\n- **RAM-Freiheit:** Bei breiten Tower-Kühlern kann der vordere Lüfter über die Speicherbänke ragen. Hohe RAM-Module passen dann eventuell nicht.\n- **Radiator-Plätze:** Prüfen Sie, ob das Gehäuse an der gewünschten Stelle (Front oder Deckel) einen 240-, 280- oder 360-mm-Radiator aufnimmt und ob er mit Lüftern noch neben das Mainboard passt.\n\n## Einbau-Tipps\n- **Wärmeleitpaste:** Bei vielen Kühlern ist sie vorab aufgetragen oder liegt bei. Eine dünne, gleichmäßige Schicht genügt; zu viel bringt keinen Vorteil.\n- **Schutzfolie abziehen:** Viele Bodenplatten sind mit einer Folie versehen – ein Klassiker unter den Einbaufehlern.\n- **AiO richtig ausrichten:** Die Pumpe sollte nicht der höchste Punkt des Kreislaufs sein, damit sich dort keine Luft sammelt. Bei Frontmontage sitzen die Schläuche daher idealerweise unten am Radiator.\n- **Lüfterkurve einstellen:** Im BIOS bzw. UEFI lassen sich die Lüfter (und bei AiOs die Pumpe) temperaturabhängig regeln. Eine sanfte Kurve hält den PC im Leerlauf leise.\n- **Staub entfernen:** Lamellen und Radiator setzen sich mit der Zeit zu. Gelegentliches Aussaugen oder Auspusten erhält die Kühlleistung.\n\n## Fazit\nEin solider Luftkühler ist für die meisten Systeme die unkomplizierteste und langlebigste Lösung. Eine AiO-Wasserkühlung lohnt sich, wenn Optik, Platz rund um den Sockel oder eine sehr hohe Abwärme im Vordergrund stehen – sofern das Gehäuse den Radiator aufnehmen kann. Entscheidend sind in beiden Fällen: passender Sockel, ausreichend Bauhöhe bzw. Radiatorplatz und etwas Reserve bei der Kühlleistung.",
+      "tags": [
+        "CPU-Kühler",
+        "PC-Bau",
+        "Kaufberatung"
+      ],
+      "author": "Redaktion",
+      "links": [
+        {
+          "label": "Kaufberater CPU-Kühler",
+          "category": "KUEHLER",
+          "advisor": true
+        },
+        {
+          "label": "Luftkühler ohne RGB",
+          "category": "KUEHLER",
+          "filters": {
+            "cool_type": [
+              "Luftkühler"
+            ],
+            "cool_rgb": [
+              "ohne RGB"
+            ]
+          }
+        },
+        {
+          "label": "AiO-Wasserkühlungen mit 280 oder 360 mm",
+          "category": "KUEHLER",
+          "filters": {
+            "cool_type": [
+              "AiO-Wasserkühlung"
+            ],
+            "cool_size": [
+              "280 mm",
+              "360 mm"
+            ]
+          }
+        },
+        {
+          "label": "PWM-Lüfter im 3er-Pack",
+          "category": "LUEFTER",
+          "filters": {
+            "fan_pack": [
+              "3er-Pack"
+            ],
+            "fan_feat": [
+              "PWM (Drehzahl regelbar)"
+            ]
+          }
+        }
+      ]
+    },
     {
       "id": "heimnetz-router-mesh-lan-planen",
       "date": "2026-12-01",
