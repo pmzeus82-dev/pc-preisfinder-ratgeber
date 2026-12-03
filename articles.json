@@ -1,8 +1,66 @@
 {
   "version": 1,
   "title": "PC-Preisfinder Ratgeber",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "articles": [
+    {
+      "id": "grafikkarte-kaufen-checkliste",
+      "date": "2026-12-03",
+      "title": "Grafikkarte kaufen: Auflösung, VRAM, Netzteil und Platz",
+      "teaser": "Welche Leistungsklasse zum Monitor passt, wie viel Grafikspeicher sinnvoll ist und welche Checks vor dem Einbau einer neuen Grafikkarte wichtig sind.",
+      "summary": "Die passende Grafikkarte richtet sich zuerst nach Auflösung und Bildwiederholrate des Monitors. Genug Grafikspeicher verhindert Ruckler, macht eine langsame Karte aber nicht schneller. Vor dem Kauf Länge und Dicke im Gehäuse, empfohlene Netzteilleistung, Stromstecker sowie bei älteren Systemen PCIe-Anbindung und Resizable BAR prüfen.",
+      "image": "https://raw.githubusercontent.com/pmzeus82-dev/pc-preisfinder-ratgeber/main/img/grafikkarte-kaufen-checkliste.webp",
+      "imageCredit": "Jacek Halicki / Wikimedia Commons",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_(3).jpg",
+      "body": "## Erst klären: Wofür und auf welchem Monitor?\nDie Grafikkarte ist in einem Gaming-PC meist das teuerste Einzelteil – und das Bauteil, bei dem man am leichtesten zu viel oder zu wenig kauft. Der beste Startpunkt ist deshalb nicht das Datenblatt, sondern Ihr **Monitor**. Auflösung und Bildwiederholrate bestimmen, wie viel Rechenarbeit die Karte pro Sekunde leisten muss.\n\n- **Full HD:** Hier genügt für die meisten Spiele eine Einsteiger-Karte.\n- **WQHD:** Rund 1,8-mal so viele Bildpunkte wie Full HD – hier spielt die Mittelklasse ihre Stärken aus.\n- **4K UHD:** Viermal so viele Bildpunkte wie Full HD. Wer hier mit hohen Details und hohen Bildraten spielen will, braucht eine Karte der Oberklasse oder setzt bewusst auf Upscaling.\n\nEin Monitor mit 144 Hz oder mehr bringt nur dann einen spürbaren Vorteil, wenn die Grafikkarte auch entsprechend viele Bilder pro Sekunde liefert. Umgekehrt ist eine sehr schnelle Karte an einem 60-Hz-Büromonitor oft verschenktes Geld.\n\nWer gar nicht spielt, sondern nur Büroarbeit, Videos und Surfen erledigt, braucht häufig gar keine eigene Grafikkarte: Viele Prozessoren bringen eine **integrierte Grafik (iGPU)** mit. Achten Sie dann darauf, dass die CPU kein „F“ bzw. „KF“ im Namen trägt – diese Intel-Modelle haben keine iGPU.\n\n## Grafikspeicher (VRAM): genug, aber kein Selbstzweck\nDer Grafikspeicher hält Texturen, Geometrie und Zwischenbilder vor. Ist er zu klein, muss die Karte Daten über den langsameren Weg aus dem Arbeitsspeicher nachladen – das zeigt sich eher in **Rucklern und Nachladeeffekten** als in einer niedrigeren Durchschnitts-Bildrate. Der Bedarf steigt mit Auflösung, Texturdetails und Raytracing.\n\nFaustregeln:\n- Für aktuelle Spiele in Full HD ist mehr als das Minimum ein sinnvoller Puffer, wenn die Karte einige Jahre halten soll.\n- Für WQHD und 4K lohnt sich mehr Speicher deutlich eher.\n- Mehr VRAM macht eine langsame Karte aber nicht schneller. Entscheidend ist das Zusammenspiel von Grafikchip und Speicher – vergleichen Sie Karten deshalb innerhalb derselben Leistungsklasse.\n\n## Upscaling und Frame Generation\nAlle drei großen Hersteller bieten Verfahren an, die das Bild in niedrigerer Auflösung berechnen und hochrechnen: **DLSS** (Nvidia), **FSR** (AMD) und **XeSS** (Intel). Zusätzlich gibt es „Frame Generation“, bei der Zwischenbilder eingefügt werden. Das kann die Bildrate deutlich anheben, erhöht bei Frame Generation aber die Eingabeverzögerung leicht und funktioniert nur in Spielen, die das Verfahren unterstützen. Prüfen Sie bei Ihren Lieblingsspielen, welche Verfahren angeboten werden – Herstellerangaben zu „bis zu x-facher Leistung“ beziehen sich meist auf solche Techniken.\n\n## Passt die Karte in den PC?\nModerne Grafikkarten sind oft lang, dick und schwer. Vor dem Kauf prüfen:\n\n1. **Länge:** Das Gehäuse nennt eine maximale Grafikkartenlänge. Frontlüfter oder ein Radiator vorne verkürzen den Platz.\n2. **Dicke:** Karten belegen zwei, drei oder mehr Slots. Darunter liegende PCIe- oder M.2-Plätze können verdeckt werden.\n3. **Höhe:** Bei schmalen Gehäusen kann der Stromstecker oben an der Karte mit der Seitenwand kollidieren.\n4. **Gewicht:** Schwere Karten sollten mit einer Stütze („Anti-Sag-Halterung“) abgesichert werden; viele liegen bereits bei.\n\n## Netzteil und Stromanschlüsse\nDer Hersteller nennt für jede Karte eine **empfohlene Netzteilleistung** und die nötigen Stromstecker. Gängig sind 8-polige PCIe-Stecker (6+2) und bei neueren, stromhungrigen Karten der Anschluss **12V-2x6** (Nachfolger von 12VHPWR). Wichtig:\n\n- Nutzen Sie möglichst das **native Kabel** des Netzteils oder den mitgelieferten Adapter – keine Billig-Adapter.\n- Der 12V-2x6-Stecker muss **vollständig und gerade** einrasten; das Kabel nicht direkt hinter dem Stecker scharf knicken.\n- Pro 8-Pin-Buchse der Karte möglichst einen eigenen Kabelstrang verwenden, statt einen Strang mit zwei Steckern zu „verketten“.\n\nMehr zur passenden Leistung lesen Sie in unserem Ratgeber „Welches Netzteil brauche ich?“.\n\n## Mainboard und Prozessor\nGrafikkarten passen in jeden PCIe-x16-Steckplatz und sind abwärtskompatibel. Einige Einsteigerkarten nutzen aber nur **acht PCIe-Lanes**. In älteren Systemen mit PCIe 3.0 kann das bei knappem Grafikspeicher etwas Leistung kosten – ein Blick ins Datenblatt lohnt sich beim Aufrüsten.\n\nBei Intel-Arc-Karten empfiehlt Intel ausdrücklich, **Resizable BAR** im BIOS zu aktivieren; ältere Plattformen ohne diese Funktion sind dafür weniger geeignet. Und: Ein sehr alter Prozessor kann eine schnelle Grafikkarte ausbremsen, vor allem bei hohen Bildraten in Full HD.\n\n## Lautstärke und Ausstattung\nKarten mit demselben Grafikchip unterscheiden sich vor allem beim **Kühler**. Größere Kühler mit drei Lüftern arbeiten unter Last oft leiser, brauchen aber mehr Platz. Eine **0-dB-Funktion** (Lüfter stehen im Leerlauf still) ist im Alltag angenehm. Prüfen Sie außerdem die **Anschlüsse**: Passt HDMI bzw. DisplayPort in der nötigen Version zu Ihrem Monitor und gegebenenfalls zum Fernseher?\n\n## Kurz-Checkliste\n- Leistungsklasse passend zu Auflösung und Bildwiederholrate des Monitors wählen\n- Genug Grafikspeicher für die geplante Nutzungsdauer\n- Länge, Dicke und Gewicht mit dem Gehäuse abgleichen\n- Empfohlene Netzteilleistung und Stromstecker prüfen\n- Bei älteren Mainboards: PCIe-Anbindung und Resizable BAR beachten\n- Preise im Verlauf beobachten – der Grafikkartenmarkt schwankt stark",
+      "tags": [
+        "Grafikkarte",
+        "Gaming",
+        "Kaufberatung"
+      ],
+      "author": "Redaktion",
+      "links": [
+        {
+          "label": "Kaufberater Grafikkarte",
+          "category": "GPU",
+          "advisor": true
+        },
+        {
+          "label": "Mittelklasse-Karten für WQHD mit 16 GB",
+          "category": "GPU",
+          "filters": {
+            "gpu_class": [
+              "Mittelklasse (WQHD)"
+            ],
+            "gpu_vram": [
+              "16 GB"
+            ]
+          }
+        },
+        {
+          "label": "Kompakte Grafikkarten (≤ 2 Lüfter)",
+          "category": "GPU",
+          "filters": {
+            "gpu_size": [
+              "kompakt (≤ 2 Lüfter)"
+            ]
+          }
+        },
+        {
+          "label": "Netzteile ab 700 W, 80 PLUS Gold",
+          "category": "NETZTEIL",
+          "filters": {
+            "psu_watt": [
+              "ab 700 W"
+            ],
+            "psu_eff": [
+              "ab Gold"
+            ]
+          }
+        }
+      ]
+    },
     {
       "id": "cpu-kuehler-luft-oder-aio",
       "date": "2026-12-02",
