@@ -1,8 +1,60 @@
 {
   "version": 1,
   "title": "PC-Preisfinder Ratgeber",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "articles": [
+    {
+      "id": "fertig-pc-kaufen-checkliste",
+      "date": "2026-12-04",
+      "title": "Fertig-PC kaufen: Die wichtigsten Checks vor dem Kauf",
+      "teaser": "Worauf es bei Komplett-PCs neben Prozessor und Grafikkarte ankommt – von Arbeitsspeicher und Netzteil bis zu Kühlung, Windows-Lizenz und Gewährleistung.",
+      "summary": "Bei Fertig-PCs lohnt der Blick über Prozessor und Grafikkarte hinaus: Arbeitsspeicher als zwei Module, eine NVMe-SSD und ein Markennetzteil mit 80-PLUS-Zertifizierung sind oft die Unterschiede zwischen guten und billigen Angeboten. Außerdem prüfen, ob eine Windows-Lizenz enthalten ist und was die Garantie abdeckt; die gesetzliche Gewährleistung beim Händler beträgt zwei Jahre.",
+      "image": "https://raw.githubusercontent.com/pmzeus82-dev/pc-preisfinder-ratgeber/main/img/fertig-pc-kaufen-checkliste.webp",
+      "imageCredit": "Jacek Halicki / Wikimedia Commons",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Wn%C4%99trze_komputera_PC.jpg",
+      "body": "## Fertig-PC oder selbst bauen?\nEin Komplett-PC spart Zeit: Er kommt zusammengebaut, meist mit installiertem Betriebssystem, und bei Problemen gibt es einen Ansprechpartner für das ganze Gerät. Dafür sieht man im Angebot oft nur die Schlagworte, die gut klingen – Prozessor und Grafikkarte –, während die übrigen Bauteile im Kleingedruckten verschwinden. Genau dort entscheidet sich aber, ob der PC lange Freude macht. Diese Checkliste hilft, Angebote sachlich zu vergleichen.\n\n## 1. Prozessor und Grafikkarte passend zum Zweck\n- **Büro, Surfen, Streaming:** Ein aktueller Prozessor der Mittelklasse mit integrierter Grafik reicht in der Regel. Eine eigene Grafikkarte ist hier unnötig und treibt Preis, Stromverbrauch und Lautstärke.\n- **Gaming:** Die Grafikkarte ist das wichtigste Bauteil. Sie sollte zur Auflösung des Monitors passen (Full HD, WQHD oder 4K). Ein sehr teurer Prozessor neben einer schwachen Grafikkarte ist ein typisches Ungleichgewicht in Fertig-PCs.\n- **Bild- und Videobearbeitung:** Hier zählen mehr Prozessorkerne, viel Arbeitsspeicher und schneller Speicher.\n\nAchten Sie auf die **genaue Modellbezeichnung**. Angaben wie „Gaming-Grafik“ oder „Core-i7-Leistung“ ohne Modellnummer sind nicht vergleichbar. Auch innerhalb einer Prozessorklasse gibt es mehrere Generationen mit deutlichen Unterschieden.\n\n## 2. Arbeitsspeicher: Menge und Aufteilung\nFür Alltag und Gaming gelten heute 16 GB als solide Basis, 32 GB als komfortabel für anspruchsvolle Spiele und Bearbeitung. Fragen Sie nach, ob der Speicher als **zwei Module** (Dual-Channel) verbaut ist – ein einzelnes Modul kostet spürbar Leistung, vor allem bei integrierter Grafik. Praktisch ist außerdem, wenn freie Steckplätze für eine spätere Erweiterung bleiben.\n\n## 3. SSD: Größe und Typ\nEine **NVMe-SSD** als Systemlaufwerk sollte selbstverständlich sein. Spiele belegen heute oft viel Platz, deshalb ist 1 TB für Gaming-PCs ein sinnvoller Ausgangspunkt. Steht nur „SSD“ ohne Hersteller oder Typ im Angebot, lohnt eine Nachfrage. Gut ist ein freier M.2-Steckplatz für eine zweite SSD.\n\n## 4. Netzteil – der häufigste Sparposten\nDas Netzteil versorgt alle Bauteile und wird in Angeboten gern verschwiegen. Prüfen Sie:\n- **Hersteller und Modell** sind genannt, nicht nur eine Wattzahl.\n- Die Leistung passt zur Grafikkarte; Grafikkartenhersteller nennen dafür eine Empfehlung.\n- Eine Effizienz-Zertifizierung wie **80 PLUS Bronze oder besser** ist ein Mindestmaß an Qualität.\n\nEin knapp bemessenes oder namenloses Netzteil kann später ein Grafikkarten-Upgrade verhindern.\n\n## 5. Mainboard, Kühlung und Gehäuse\n- **Mainboard:** Chipsatz und Anschlüsse bestimmen, was sich später nachrüsten lässt (weitere SSDs, schnellere USB-Ports, WLAN).\n- **Kühlung:** Ein ausreichend großer CPU-Kühler und mindestens zwei Gehäuselüfter (einer zieht Luft hinein, einer hinaus) halten den PC kühl und leiser. Ein sehr geschlossenes Gehäuse mit Glasfront und wenigen Lüftern kann zu Hitzestau führen.\n- **Gehäuse:** Genug Platz und Standardmaße erleichtern spätere Aufrüstungen. Manche Komplett-PCs großer Marken nutzen eigene Mainboard- und Netzteilformate, die sich schwer austauschen lassen.\n\n## 6. Betriebssystem und Software\nKlären Sie, ob eine **Windows-Lizenz** enthalten ist oder der PC „ohne Betriebssystem“ geliefert wird – das erklärt oft Preisunterschiede. Vorinstallierte Testversionen und Zusatzprogramme lassen sich meist deinstallieren, kosten aber Zeit.\n\n## 7. Garantie, Gewährleistung und Service\nBeim Kauf von einem gewerblichen Händler haben Sie in Deutschland gesetzlich **zwei Jahre Gewährleistung**. Online gekaufte Geräte können Sie innerhalb von **14 Tagen** widerrufen. Eine Herstellergarantie ist eine freiwillige Zusatzleistung – lesen Sie, was sie abdeckt (Vor-Ort-Service oder Einschicken) und ob das Öffnen des Gehäuses oder ein Aufrüsten erlaubt ist.\n\n## Kurz-Checkliste vor dem Kauf\n1. Prozessor und Grafikkarte mit genauer Modellnummer genannt?\n2. Mindestens 16 GB RAM, möglichst als zwei Module?\n3. NVMe-SSD mit passender Größe?\n4. Netzteil mit Hersteller, Modell und 80-PLUS-Zertifizierung?\n5. Ausreichende Kühlung und Standard-Bauteile für spätere Upgrades?\n6. Windows-Lizenz enthalten oder nicht?\n7. Garantiebedingungen und Service verstanden?\n\nWer diese Punkte abhakt, kann Angebote fair vergleichen und erkennt schnell, ob ein günstiger Preis auf Kosten wichtiger Bauteile geht.",
+      "tags": [
+        "Komplett-PC",
+        "Kaufberatung",
+        "Checkliste"
+      ],
+      "author": "Redaktion",
+      "links": [
+        {
+          "label": "Komplett-PCs mit Mittelklasse-Grafik (WQHD)",
+          "category": "KOMPLETT_PC",
+          "filters": {
+            "pc_gpu": [
+              "Mittelklasse (WQHD)"
+            ],
+            "pc_ram": [
+              "32 GB"
+            ]
+          },
+          "advisor": false
+        },
+        {
+          "label": "Büro-PCs ohne Grafikkarte, mit Windows",
+          "category": "KOMPLETT_PC",
+          "filters": {
+            "pc_gpu": [
+              "ohne Grafikkarte (Büro)"
+            ],
+            "pc_os": [
+              "mit Windows"
+            ]
+          },
+          "advisor": false
+        },
+        {
+          "label": "Kaufberater Komplett-PC",
+          "category": "KOMPLETT_PC",
+          "filters": {},
+          "advisor": true
+        }
+      ]
+    },
     {
       "id": "grafikkarte-kaufen-checkliste",
       "date": "2026-12-03",
